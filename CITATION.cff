@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+type: software
+title: "Claws"
+authors:
+  - {family-names: Xia, given-names: Zaishuo}
+  - {family-names: Naderi, given-names: Shawheen}
+  - {family-names: Lu, given-names: Weyl}
+  - {family-names: Chen, given-names: Yubei}
+version: 0.1.0
+license: GPL-2.0-only
+repository-code: "https://github.com/sailab-ai/claws"
+preferred-citation:
+  type: article
+  title: "Cloning Atari Worlds: Learning Games in the Weights"
+  authors:
+    - {family-names: Xia, given-names: Zaishuo}
+    - {family-names: Naderi, given-names: Shawheen}
+    - {family-names: Lu, given-names: Weyl}
+    - {family-names: Chen, given-names: Yubei}
+  journal: "arXiv preprint arXiv:2612.13841"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.13841"

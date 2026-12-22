@@ -1,0 +1,128 @@
+{
+ "hero-s0.pt": {
+  "bytes": 4947337,
+  "game": "hero",
+  "kind": "policy",
+  "path": "assets/agents/hero/s0.pt",
+  "sha256": "f3e19fec2ad179301aba97fb9fc20e4ddab0f692e7535d93566a6f13ce693d5a"
+ },
+ "hero-s1.pt": {
+  "bytes": 4947337,
+  "game": "hero",
+  "kind": "policy",
+  "path": "assets/agents/hero/s1.pt",
+  "sha256": "fa61ef6d737c990f6c91b36877999173343f24528104901e7514cb86bae17118"
+ },
+ "hero-s2.pt": {
+  "bytes": 4947337,
+  "game": "hero",
+  "kind": "policy",
+  "path": "assets/agents/hero/s2.pt",
+  "sha256": "c2c9c774b9bd0151eb39272e41a1c99a49d8789f1fee3be06ff46683c0e43996"
+ },
+ "hero-wm.pt": {
+  "bytes": 136413419,
+  "game": "hero",
+  "kind": "world",
+  "path": "assets/models/hero/ema_only.pt",
+  "sha256": "35c1b8fe04ab35446cc6c0635132bc64aca40e9d3f083599ad06d90e6c1b4054"
+ },
+ "kungfumaster-s0.pt": {
+  "bytes": 6020993,
+  "game": "kungfumaster",
+  "kind": "policy",
+  "path": "assets/agents/kungfumaster/s0.pt",
+  "sha256": "e4b60da92119aa18e1b9eb326191bcff77120eb834e2406899fbe427172031fc"
+ },
+ "kungfumaster-s1.pt": {
+  "bytes": 6020993,
+  "game": "kungfumaster",
+  "kind": "policy",
+  "path": "assets/agents/kungfumaster/s1.pt",
+  "sha256": "0dac48c4853f04f3654ba1a4dfdf65ed2dcb22156c01d53c532a40eadc350f7f"
+ },
+ "kungfumaster-s2.pt": {
+  "bytes": 6020993,
+  "game": "kungfumaster",
+  "kind": "policy",
+  "path": "assets/agents/kungfumaster/s2.pt",
+  "sha256": "4732261c13dba3abaab1a9aa69b3352ab1bec20e29527aaa7be076e531e01d98"
+ },
+ "kungfumaster-wm.pt": {
+  "bytes": 136176619,
+  "game": "kungfumaster",
+  "kind": "world",
+  "path": "assets/models/kungfumaster/ema_only.pt",
+  "sha256": "c9ba29dd407f8229d5fa7987ba395f26000f09fb1b2993cfddcaef50bab1104d"
+ },
+ "qbert-s0.pt": {
+  "bytes": 9045784,
+  "game": "qbert",
+  "kind": "policy",
+  "path": "assets/agents/qbert/s0.pt",
+  "sha256": "2722f2cc7a13ec7f5d43f0ef101860b3244882a97d62ea0048bfc2e8846f9af2"
+ },
+ "qbert-s1.pt": {
+  "bytes": 9045784,
+  "game": "qbert",
+  "kind": "policy",
+  "path": "assets/agents/qbert/s1.pt",
+  "sha256": "8488766d1222235d19d9974a64571296cfa4da0778146902fdc8e1c1477483f9"
+ },
+ "qbert-s2.pt": {
+  "bytes": 9045784,
+  "game": "qbert",
+  "kind": "policy",
+  "path": "assets/agents/qbert/s2.pt",
+  "sha256": "46334dc93390bfcb2b9e0618cada0371463939d14b39ab6739256751270e97da"
+ },
+ "qbert-wm.pt": {
+  "bytes": 136251451,
+  "game": "qbert",
+  "kind": "world",
+  "path": "assets/models/qbert/ema_only.pt",
+  "sha256": "9c066e38808ca5bf980213a95d82b402008327013c8578ce7bf983e960a6edd5"
+ },
+ "upndown-renderer.pt": {
+  "bytes": 42623901,
+  "game": "upndown",
+  "kind": "renderer",
+  "path": "assets/renderers/upndown.pt",
+  "sha256": "24ebfa0b527767af6ee98d1eb7aa732276983bb6eddfd187ceaf8e6019e61428"
+ },
+ "upndown-rules.npz": {
+  "bytes": 36643,
+  "game": "upndown",
+  "kind": "rules",
+  "path": "assets/renderers/rules/upndown.npz",
+  "sha256": "75ad7d926d71560600237e6a414bb0d5bbe4a7577fc87e661b72ffdbedfedda3"
+ },
+ "upndown-s0.pt": {
+  "bytes": 5261110,
+  "game": "upndown",
+  "kind": "policy",
+  "path": "assets/agents/upndown/s0.pt",
+  "sha256": "0f088662d9506ba9b60834df905b4b50bddeea901e0a0fd5301e4219f716ade6"
+ },
+ "upndown-s1.pt": {
+  "bytes": 5261110,
+  "game": "upndown",
+  "kind": "policy",
+  "path": "assets/agents/upndown/s1.pt",
+  "sha256": "6fc50ed2483d4d89e78c26cd80e0a5dbfafd395fbdb6baef5152da9f889c5780"
+ },
+ "upndown-s2.pt": {
+  "bytes": 5261110,
+  "game": "upndown",
+  "kind": "policy",
+  "path": "assets/agents/upndown/s2.pt",
+  "sha256": "22de5fea680f12365fcc3e77c7457a9476cda1a0016284c9f5d8af9fde17abb4"
+ },
+ "upndown-wm.pt": {
+  "bytes": 135742041,
+  "game": "upndown",
+  "kind": "world",
+  "path": "assets/models/upndown/ema_only.pt",
+  "sha256": "d9772162f913e808e5f96965b938acc8cd74fed5473126823c86382c51651161"
+ }
+}
