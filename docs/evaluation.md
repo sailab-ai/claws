@@ -21,6 +21,9 @@ median over 25 games of the score above random play, relative to agents trained 
 training, reward, lives and game over are read from the predicted bytes with
 [ALE's per-game rules](../claws/rl/readouts.py).
 
+The Asterix curve in the README is PPO from pixels: every 1M steps, 32 full games in real Atari, mean of seeds 0 to 2. The screens
+beside it show one agent playing in Claws at two checkpoints.
+
 ## Coverage
 
 What a model gets wrong follows what its data covers, which is the paper's central finding and the reason for the
