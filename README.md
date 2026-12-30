@@ -9,6 +9,14 @@
   <a href="https://github.com/sailab-ai/claws/releases/tag/v0.1.0"><img src="docs/media/btn-weights.png" height="42" alt="Weights"></a>
 </p>
 
+<p align="center">
+  <strong>World models on Hugging Face</strong> ·
+  <a href="https://huggingface.co/xiazaishuo/claws-upndown">Up'n Down</a> ·
+  <a href="https://huggingface.co/xiazaishuo/claws-kungfumaster">Kung-Fu Master</a> ·
+  <a href="https://huggingface.co/xiazaishuo/claws-hero">H.E.R.O.</a> ·
+  <a href="https://huggingface.co/xiazaishuo/claws-qbert">Q*bert</a>
+</p>
+
 <h3 align="center">Whole Atari games, running inside neural networks.<br>Learned from data. Exact, frame after frame.</h3>
 
 <p align="center"><img src="docs/media/stats.png" width="100%" alt="99.999% next-state accuracy over 119 million predictions. 16,151 error-free episodes. 30 minutes with zero state errors. 101% of real-game training, median over 25 games"></p>
