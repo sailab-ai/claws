@@ -3,18 +3,11 @@
 <p align="center"><a href="https://sailab.ai/cloning-atari-worlds/play/"><img src="docs/media/hero.webp" width="100%" alt="Cloning Atari Worlds. Sixteen Atari games, each running in a neural world model"></a></p>
 
 <p align="center">
-  <a href="https://sailab.ai/cloning-atari-worlds/play/"><img src="docs/media/btn-play.png" height="42" alt="Play live"></a>&nbsp;
-  <a href="https://arxiv.org/abs/2612.13841"><img src="docs/media/btn-paper.png" height="42" alt="Paper"></a>&nbsp;
-  <a href="https://sailab.ai/cloning-atari-worlds/"><img src="docs/media/btn-page.png" height="42" alt="Project page"></a>&nbsp;
+  <a href="https://sailab.ai/cloning-atari-worlds/play/"><img src="docs/media/btn-play.png" height="42" alt="Play live"></a>
+  <a href="https://arxiv.org/abs/2612.13841"><img src="docs/media/btn-paper.png" height="42" alt="Paper"></a>
+  <a href="https://sailab.ai/cloning-atari-worlds/"><img src="docs/media/btn-page.png" height="42" alt="Project page"></a>
   <a href="https://github.com/sailab-ai/claws/releases/tag/v0.1.0"><img src="docs/media/btn-weights.png" height="42" alt="Weights"></a>
-</p>
-
-<p align="center">
-  <strong>World models on Hugging Face</strong> ·
-  <a href="https://huggingface.co/xiazaishuo/claws-upndown">Up'n Down</a> ·
-  <a href="https://huggingface.co/xiazaishuo/claws-kungfumaster">Kung-Fu Master</a> ·
-  <a href="https://huggingface.co/xiazaishuo/claws-hero">H.E.R.O.</a> ·
-  <a href="https://huggingface.co/xiazaishuo/claws-qbert">Q*bert</a>
+  <a href="https://huggingface.co/models?author=xiazaishuo&amp;search=claws" title="Claws checkpoints on Hugging Face"><img src="docs/media/btn-huggingface.svg" height="42" alt="Hugging Face"></a>
 </p>
 
 <h3 align="center">Whole Atari games, running inside neural networks.<br>Learned from data. Exact, frame after frame.</h3>
